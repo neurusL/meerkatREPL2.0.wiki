@@ -18,7 +18,7 @@
         - maybe some microbenchmarks to illustrate how particular situations are handled
         - need realistic benchmarks - motivated by real apps (and we should implement simple versions of the apps)
         - the realistic benchmarks should be "interesting" for performance
-          - they require good performance
+          - they require good performance (latency, throughput)
           - they stress characteristics of our protocol
 
 ### Other possible things to include, either in the first paper or in separate or follow-up papers
