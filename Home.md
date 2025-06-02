@@ -21,6 +21,7 @@
             - e.g. the DREAM distributed reactive programming system
               - provide different consistency levels - full glitch freedom requires locking during propagation, so we could perform better
               - https://margara.faculty.polimi.it/papers/dream_debs14.pdf
+              - another paper from the same project: "On the Semantics of Distributed Reactive Programming: The Cost of Consistency"
               - https://github.com/allprojects/dream-java
         - the realistic benchmarks should be "interesting" for performance
           - they require good performance (latency, throughput)
