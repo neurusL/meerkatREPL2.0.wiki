@@ -17,6 +17,11 @@
       - benchmarks
         - maybe some microbenchmarks to illustrate how particular situations are handled
         - need realistic benchmarks - motivated by real apps (and we should implement simple versions of the apps)
+          - can we copy/adapt benchmarks from competing systems
+            - e.g. the DREAM distributed reactive programming system
+              - provide different consistency levels - full glitch freedom requires locking during propagation, so we could perform better
+              - https://margara.faculty.polimi.it/papers/dream_debs14.pdf
+              - https://github.com/allprojects/dream-java
         - the realistic benchmarks should be "interesting" for performance
           - they require good performance (latency, throughput)
           - they stress characteristics of our protocol
