@@ -1,11 +1,11 @@
-0 Baseline: Historiographer with distribution and updates
-1 Semantic properties of the algorithm and language
-2 Performance evaluation
-3 Front end
-4 Persistence
-5 Security 
-6a Causally consistent tables
-6b Eventual consistency implemented with replication
-7 Disconnected operation 
-8 Reliability 
-9 Federation 
+1. Baseline: Historiographer with distribution and updates
+1. Semantic properties of the algorithm and language
+1. Performance evaluation
+1. Front end
+1. Persistence
+1. Security 
+1. Causally consistent tables
+1. Eventual consistency implemented with replication
+1. Disconnected operation 
+1. Reliability 
+1. Federation 
