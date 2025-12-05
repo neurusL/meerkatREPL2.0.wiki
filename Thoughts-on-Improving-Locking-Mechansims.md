@@ -1,0 +1,2 @@
+Based on today's PLunch, I didn’t study Kaz’s work https://dl.acm.org/doi/pdf/10.1145/3694906.3743341 closely, but I have a faint intuition that the optimistic locks(OL) can be used for code update, where conflicts are presumably rare.
+Our current locking mechanisms require upgrade lock on node we write to, and read locks on their transitively subscribers, we can think of an improved mechanism built on OL, and improve it where less read locks are needed.
