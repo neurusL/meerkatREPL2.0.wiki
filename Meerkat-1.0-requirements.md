@@ -5,6 +5,7 @@ Things to consider
 * discovery service?  "find me service Example1" -- common in microservices - register the name of the instance
   * connecting to the discovery service is a URL - a configuration
   * this would be a natural first part of a distributed virtual machine
+  * actually: once we have tables (importantly: that can hold service references), a discovery service is relatively easy to implement as a component.
 * import vs. connect.  import is definitions, a module thing?  vs. connect is to an instance
 * "how" as well as "what" for connections - e.g. JSON over HTTP
 * "monitor" vs "watch"
