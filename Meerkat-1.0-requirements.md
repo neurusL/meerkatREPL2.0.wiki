@@ -76,6 +76,7 @@ do s1.inc_x;            // prints "s2.z = 8"
 
 # Things to consider
 
+* What is the failure model?  perhaps something like do <action> except <failure-handler>?
 * Should Meerkat follow the [orthogonal persistence](https://github.com/mighty-gerbils/gerbil-persist/blob/master/persist.md) model?
 * Eventually support replication of an existing service
 * use "export" as JavaScript does?  or "publish"?  or "public"?
